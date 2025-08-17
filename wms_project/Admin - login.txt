@@ -1,0 +1,7 @@
+Admin
+username = admin
+password = admin2000
+
+Rider
+username = rider
+password = rider2000
